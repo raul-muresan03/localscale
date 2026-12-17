@@ -46,7 +46,7 @@ Common types: `feat`, `fix`, `docs`, `chore`, `refactor`, `test`, `ci`, `build`,
 2. Use a Conventional Commits-style PR title.
 3. Make sure CI passes: lint, unit tests, debug APK build.
 4. Merge with squash so `main` gets one clean Conventional Commit per PR.
-5. Delete the branch after merge.
+5. Keep the working branch (local and remote) after merge. Delete a branch only when explicitly asked — never on your own initiative.
 
 Before opening a PR, run locally:
 
