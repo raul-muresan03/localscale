@@ -1,0 +1,11 @@
+local.properties
+.gradle/
+build/
+app/build/
+*.apk
+*.aab
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+.agents/
