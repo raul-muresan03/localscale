@@ -40,6 +40,15 @@ Examples:
 
 Common types: `feat`, `fix`, `docs`, `chore`, `refactor`, `test`, `ci`, `build`, `perf`, `style`.
 
+## Commit size
+
+Plan the feature first and split it into coherent, deliverable, verifiable units. Commits and PRs should be medium-sized:
+
+- not atomic or trivial (one line in CONTRIBUTING, an isolated rename);
+- not huge bundles of unrelated changes.
+
+Group small related changes for the same feature into one commit. The goal is a readable history — squash PRs to one Conventional Commit instead of accumulating thousands of micro-commits.
+
 ## Pull request flow
 
 1. Push your branch and open a PR targeting `main`.
